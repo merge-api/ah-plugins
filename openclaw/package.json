@@ -41,11 +41,6 @@
   "peerDependencies": {
     "openclaw": ">=2026.3.24-beta.2"
   },
-  "peerDependenciesMeta": {
-    "openclaw": {
-      "optional": true
-    }
-  },
   "devDependencies": {
     "typescript": "^5.4.0"
   },

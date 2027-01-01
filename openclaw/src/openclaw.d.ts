@@ -1,8 +1,0 @@
-declare module "openclaw/plugin-sdk/plugin-entry" {
-  export function definePluginEntry(entry: {
-    id: string;
-    name: string;
-    description: string;
-    register(): void;
-  }): unknown;
-}
